@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Muncho HTML Frontend</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Muncho</span></a>
+        <form class="nav-search" action="restaurants.html" method="get">
+            <input name="q" placeholder="Search food or restaurant" aria-label="Search food or restaurant">
+            <button type="submit">Search</button>
+        </form>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle><span></span><span></span><span></span></button>
+        <div class="nav-links" data-nav-menu>
+            <a href="index.html">Home</a>
+            <a href="../seller/login.php">Seller Login</a>
+            <a href="../admin/login.php">Admin Login</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>Light</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="container dashboard-shell">
+        <aside class="side-nav">
+            <a class="active" href="dashboard.html">Dashboard</a>
+            <a href="../seller/menu.php">Seller menu</a>
+            <a href="../seller/orders.php">Seller orders</a>
+            <a href="../admin/dashboard.php">Admin dashboard</a>
+        </aside>
+        <div>
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Dashboard</span>
+                    <h1>Dashboard preview</h1>
+                    <p>Monitor orders, menu items, approvals, and sales value.</p>
+                </div>
+            </div>
+            <div class="grid grid-4">
+                <div class="card stat-card"><strong>7</strong><span>Orders</span></div>
+                <div class="card stat-card"><strong>24</strong><span>Menu items</span></div>
+                <div class="card stat-card"><strong>2</strong><span>Pending approvals</span></div>
+                <div class="card stat-card"><strong>Rs. 11,000</strong><span>Sales value</span></div>
+            </div>
+            <div class="section-header" style="margin-top: 28px;">
+                <div>
+                    <h2>Recent orders</h2>
+                    <p>Latest activity across the food ordering system.</p>
+                </div>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>Order</th>
+                        <th>Customer</th>
+                        <th>Restaurant</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>MUNDEMO003</td>
+                        <td>Zara Sheikh</td>
+                        <td>Taco Fiesta</td>
+                        <td>Rs. 1,710</td>
+                        <td><span class="badge badge-info">Out for delivery</span></td>
+                    </tr>
+                    <tr>
+                        <td>MUNDEMO002</td>
+                        <td>Hamza Ali</td>
+                        <td>Burger Lab</td>
+                        <td>Rs. 1,230</td>
+                        <td><span class="badge badge-info">Preparing</span></td>
+                    </tr>
+                    <tr>
+                        <td>MUNDEMO004</td>
+                        <td>Danish Iqbal</td>
+                        <td>Sweet Crust Bakery</td>
+                        <td>Rs. 2,146</td>
+                        <td><span class="badge badge-success">Delivered</span></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="section-header" style="margin-top: 28px;">
+                <div>
+                    <h2>Order status preview</h2>
+                    <p>The customer module shows this progress bar on order history.</p>
+                </div>
+            </div>
+            <div class="card card-body">
+                <div class="status-track">
+                    <span class="active">Pending</span>
+                    <span class="active">Preparing</span>
+                    <span class="active">Out for delivery</span>
+                    <span>Delivered</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

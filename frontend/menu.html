@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Muncho HTML Frontend</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Muncho</span></a>
+        <form class="nav-search" action="restaurants.html" method="get">
+            <input name="q" placeholder="Search food or restaurant" aria-label="Search food or restaurant">
+            <button type="submit">Search</button>
+        </form>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle><span></span><span></span><span></span></button>
+        <div class="nav-links" data-nav-menu>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="../menu.php?id=1">Live Menu</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>Light</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="section">
+        <div class="container menu-heading">
+            <div>
+                <span class="eyebrow">Pakistani</span>
+                <h1>Spice Hub</h1>
+                <p>Fresh biryani, karahi, rolls, and desi comfort meals prepared daily.</p>
+                <div class="meta-row">
+                    <span class="badge">Gulberg, Lahore</span>
+                    <span class="badge badge-success">4.8 rating</span>
+                    <span class="badge">Rs. 120 delivery</span>
+                    <span class="badge">Rs. 350 minimum</span>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Spice Hub">
+        </div>
+    </section>
+
+    <section class="section section-tight">
+        <div class="container">
+            <div class="category-tabs">
+                <a href="#">All</a>
+                <a href="#">Biryani</a>
+                <a href="#">Karahi</a>
+                <a href="#">Rolls</a>
+            </div>
+            <div class="grid grid-3">
+                <article class="card menu-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=700&q=80" alt="Chicken Biryani">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Biryani</span><span class="badge badge-success">Available</span></div>
+                        <h3>Chicken Biryani</h3>
+                        <p>Aromatic rice cooked with spiced chicken and raita.</p>
+                        <span class="price">Rs. 420</span>
+                        <div class="actions" style="margin-top: 16px;">
+                            <a class="btn btn-primary btn-small" href="../login.php">Login to order</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card menu-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=700&q=80" alt="Chicken Karahi">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Karahi</span><span class="badge badge-success">Available</span></div>
+                        <h3>Chicken Karahi</h3>
+                        <p>Half karahi with tomato masala, green chilies, and naan.</p>
+                        <span class="price">Rs. 1150</span>
+                        <div class="actions" style="margin-top: 16px;">
+                            <a class="btn btn-primary btn-small" href="../login.php">Login to order</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card menu-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80" alt="Zinger Roll">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Rolls</span><span class="badge badge-success">Available</span></div>
+                        <h3>Zinger Roll</h3>
+                        <p>Crispy chicken wrapped with sauces and fresh salad.</p>
+                        <span class="price">Rs. 290</span>
+                        <div class="actions" style="margin-top: 16px;">
+                            <a class="btn btn-primary btn-small" href="../login.php">Login to order</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

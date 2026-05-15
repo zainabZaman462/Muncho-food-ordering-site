@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Muncho HTML Frontend</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Muncho</span></a>
+        <form class="nav-search" action="restaurants.html" method="get">
+            <input name="q" placeholder="Search food or restaurant" aria-label="Search food or restaurant">
+            <button type="submit">Search</button>
+        </form>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle><span></span><span></span><span></span></button>
+        <div class="nav-links" data-nav-menu>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="../login.php">Customer Login</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>Light</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="auth-shell">
+        <div class="container">
+            <form class="auth-card">
+                <div class="section-header">
+                    <div>
+                        <span class="eyebrow">Customer</span>
+                        <h1>Login</h1>
+                        <p>Welcome back. Continue to the customer login screen to place your next order.</p>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" name="email" value="customer@muncho.test">
+                    </div>
+                    <div class="field">
+                        <label for="password">Password</label>
+                        <input id="password" type="password" name="password" value="password">
+                    </div>
+                </div>
+                <div class="actions" style="margin-top: 20px;">
+                    <a class="btn btn-primary" href="../login.php">Continue to login</a>
+                    <a class="btn btn-ghost" href="../register.php">Create account</a>
+                </div>
+            </form>
+        </div>
+    </section>
+</main>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

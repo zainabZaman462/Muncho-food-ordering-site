@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muncho | HTML Frontend</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">M</span>
+            <span>Muncho</span>
+        </a>
+        <form class="nav-search" action="restaurants.html" method="get">
+            <input name="q" placeholder="Search food or restaurant" aria-label="Search food or restaurant">
+            <button type="submit">Search</button>
+        </form>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" data-nav-menu>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="login.html">Login</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="../index.php">PHP App</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>Light</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-copy">
+                <span class="eyebrow">Fresh food delivered</span>
+                <h1>Order Delicious Food from Your Favorite Restaurants</h1>
+                <p>Fast delivery, best deals, and nearby restaurants in one clean, student-friendly food ordering platform.</p>
+                <form class="search-panel search-panel-advanced" action="restaurants.html" method="get">
+                    <input name="q" placeholder="Search food or restaurant">
+                    <input name="location" placeholder="Your location">
+                    <select name="cuisine"><option>Cuisine</option><option>Pakistani</option><option>Fast Food</option></select>
+                    <select name="price"><option>Price</option><option>Budget</option><option>Premium</option></select>
+                    <select name="rating"><option>Rating</option><option>4+ stars</option></select>
+                    <button class="btn btn-primary" type="submit">Search</button>
+                </form>
+                <div class="hero-actions" style="margin-top: 18px;">
+                    <a class="btn btn-primary" href="restaurants.html">Order Now</a>
+                    <a class="btn btn-ghost" href="restaurants.html">Explore Restaurants</a>
+                </div>
+                <div class="hero-metrics">
+                    <span><strong>7+</strong> restaurants</span>
+                    <span><strong>24+</strong> dishes</span>
+                    <span><strong>6+</strong> offers</span>
+                </div>
+            </div>
+            <div class="hero-showcase" aria-hidden="true">
+                <div class="showcase-card showcase-main">
+                    <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=700&q=80" alt="">
+                    <span>Taco Fiesta</span>
+                    <strong>Loaded Beef Tacos</strong>
+                </div>
+                <div class="showcase-card showcase-float one">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="">
+                    <strong>Sweet15</strong>
+                </div>
+                <div class="showcase-card showcase-float two">
+                    <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=500&q=80" alt="">
+                    <strong>Sushi Street</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-tight">
+        <div class="container grid grid-3">
+            <div class="card stat-card"><strong>7+</strong><span>Approved restaurants</span></div>
+            <div class="card stat-card"><strong>24+</strong><span>Menu items</span></div>
+            <div class="card stat-card"><strong>6+</strong><span>Discount offers</span></div>
+        </div>
+    </section>
+
+    <section class="section section-tight">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Offers</span>
+                    <h2>Live discounts</h2>
+                    <p>Demo offer cards matching the dynamic PHP offers from MySQL.</p>
+                </div>
+            </div>
+            <div class="offer-strip">
+                <article class="offer-card">
+                    <span class="offer-code">WELCOME200</span>
+                    <h3>All restaurants</h3>
+                    <p>Rs. 200 off on orders above Rs. 1500.</p>
+                    <div class="summary-line"><span>Minimum</span><strong>Rs. 1,500</strong></div>
+                </article>
+                <article class="offer-card">
+                    <span class="offer-code">SWEET15</span>
+                    <h3>Sweet Crust Bakery</h3>
+                    <p>15 percent off bakery boxes above Rs. 1200.</p>
+                    <div class="summary-line"><span>Minimum</span><strong>Rs. 1,200</strong></div>
+                </article>
+                <article class="offer-card">
+                    <span class="offer-code">SUSHI300</span>
+                    <h3>Sushi Street</h3>
+                    <p>Rs. 300 off Sushi Street orders above Rs. 2000.</p>
+                    <div class="summary-line"><span>Minimum</span><strong>Rs. 2,000</strong></div>
+                </article>
+                <article class="offer-card">
+                    <span class="offer-code">CHAI50</span>
+                    <h3>Chai Junction</h3>
+                    <p>Rs. 50 off student snack orders above Rs. 400.</p>
+                    <div class="summary-line"><span>Minimum</span><strong>Rs. 400</strong></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Featured</span>
+                    <h2>Trending dishes</h2>
+                    <p>Rich food cards for the FYP frontend presentation.</p>
+                </div>
+            </div>
+            <div class="grid grid-3">
+                <article class="card menu-card featured-dish">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=700&q=80" alt="Loaded Beef Tacos">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Tacos</span><span class="badge badge-info">Taco Fiesta</span></div>
+                        <h3>Loaded Beef Tacos</h3>
+                        <p>Three crispy tacos filled with beef, salsa, cheese, and jalapenos.</p>
+                        <div class="summary-line"><span class="price">Rs. 820</span><a class="btn btn-primary btn-small" href="../restaurants.php">Order</a></div>
+                    </div>
+                </article>
+                <article class="card menu-card featured-dish">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate Fudge Cake">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Cakes</span><span class="badge badge-info">Sweet Crust</span></div>
+                        <h3>Chocolate Fudge Cake</h3>
+                        <p>Rich chocolate sponge layered with fudge frosting and ganache.</p>
+                        <div class="summary-line"><span class="price">Rs. 1,450</span><a class="btn btn-primary btn-small" href="../restaurants.php">Order</a></div>
+                    </div>
+                </article>
+                <article class="card menu-card featured-dish">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=700&q=80" alt="California Roll">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Sushi</span><span class="badge badge-info">Sushi Street</span></div>
+                        <h3>California Roll</h3>
+                        <p>Crab stick, cucumber, avocado, rice, nori, and sesame topping.</p>
+                        <div class="summary-line"><span class="price">Rs. 1,180</span><a class="btn btn-primary btn-small" href="../restaurants.php">Order</a></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">Popular</span>
+                    <h2>Top restaurants</h2>
+                    <p>Popular spots around Lahore with fast ordering and cash on delivery.</p>
+                </div>
+                <a class="btn btn-ghost" href="../restaurants.php">View live listing</a>
+            </div>
+            <div class="grid grid-3">
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Spice Hub">
+                    <div class="card-body">
+                        <div class="meta-row">
+                            <span class="badge">Pakistani</span>
+                            <span class="badge badge-success">4.8 rating</span>
+                        </div>
+                        <h3>Spice Hub</h3>
+                        <p>Fresh biryani, karahi, rolls, and desi comfort meals prepared daily.</p>
+                        <div class="meta-row">
+                            <span>Gulberg, Lahore</span>
+                            <span>Rs. 120 delivery</span>
+                        </div>
+                        <div class="actions" style="margin-top: 16px;">
+                            <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Burger Lab">
+                    <div class="card-body">
+                        <div class="meta-row">
+                            <span class="badge">Fast Food</span>
+                            <span class="badge badge-success">4.6 rating</span>
+                        </div>
+                        <h3>Burger Lab</h3>
+                        <p>Stacked burgers, crispy fries, and loaded deals for quick cravings.</p>
+                        <div class="meta-row">
+                            <span>Johar Town, Lahore</span>
+                            <span>Rs. 100 delivery</span>
+                        </div>
+                        <div class="actions" style="margin-top: 16px;">
+                            <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80" alt="Pasta Point">
+                    <div class="card-body">
+                        <div class="meta-row">
+                            <span class="badge">Italian</span>
+                            <span class="badge badge-info">New</span>
+                        </div>
+                        <h3>Pasta Point</h3>
+                        <p>Creamy pastas, pizzas, and baked sides with simple Italian flavors.</p>
+                        <div class="meta-row">
+                            <span>DHA, Lahore</span>
+                            <span>Rs. 150 delivery</span>
+                        </div>
+                        <div class="actions" style="margin-top: 16px;">
+                            <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-tight">
+        <div class="container">
+            <div class="experience-band">
+                <div>
+                    <span class="eyebrow">Flow</span>
+                    <h2>Simple ordering from search to delivery</h2>
+                    <p>Customer places an order, restaurant updates status, and admin monitors all activity.</p>
+                </div>
+                <div class="flow-steps">
+                    <span>Browse</span>
+                    <span>Add to cart</span>
+                    <span>Checkout</span>
+                    <span>Track order</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div>
+            <a class="brand footer-brand" href="index.html">
+                <span class="brand-mark">M</span>
+                <span>Muncho</span>
+            </a>
+            <p>A simplified multi-restaurant food ordering system.</p>
+        </div>
+        <div>
+            <h4>Frontend</h4>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="menu.html">Menu</a>
+            <a href="login.html">Login</a>
+        </div>
+        <div>
+            <h4>Backend</h4>
+            <a href="../index.php">Customer PHP</a>
+            <a href="../seller/login.php">Seller PHP</a>
+            <a href="../admin/login.php">Admin PHP</a>
+        </div>
+        <div>
+            <h4>Database</h4>
+            <p>MySQL schema: database/muncho.sql</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

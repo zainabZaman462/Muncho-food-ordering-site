@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" role="img" aria-label="Muncho food illustration">
+  <defs>
+    <linearGradient id="plate" x1="120" x2="650" y1="70" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff5dc"/>
+      <stop offset="1" stop-color="#ffd38a"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="180" x2="560" y1="130" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb12f"/>
+      <stop offset="1" stop-color="#ef3f2d"/>
+    </linearGradient>
+    <linearGradient id="green" x1="180" x2="570" y1="120" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43d98e"/>
+      <stop offset="1" stop-color="#008c72"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#1f120c" flood-opacity=".26"/>
+    </filter>
+  </defs>
+  <rect width="760" height="560" fill="none"/>
+  <g filter="url(#shadow)" opacity=".96">
+    <ellipse cx="390" cy="300" rx="255" ry="205" fill="url(#plate)"/>
+    <ellipse cx="390" cy="300" rx="195" ry="150" fill="#fff8ec" opacity=".86"/>
+    <path d="M223 282c60-108 205-139 310-73 64 40 92 105 86 174-130 42-267 33-412-26 0-25 5-50 16-75Z" fill="url(#orange)"/>
+    <path d="M257 256c40-38 96-61 157-61 56 0 109 19 149 52-87 31-188 34-306 9Z" fill="#ffcf5f"/>
+    <path d="M237 338c103 44 218 55 348 25-16 36-45 68-84 89-93 50-213 22-264-68-8-14-13-29-16-44Z" fill="#c92d20"/>
+    <circle cx="326" cy="282" r="24" fill="#fff3c5"/>
+    <circle cx="416" cy="264" r="20" fill="#fff3c5"/>
+    <circle cx="495" cy="310" r="23" fill="#fff3c5"/>
+    <path d="M251 310c76 28 191 42 324 17" fill="none" stroke="#7c2b1f" stroke-width="16" stroke-linecap="round" opacity=".34"/>
+    <path d="M260 227c34-38 91-69 151-76 16-2 30 10 32 26s-10 30-26 32c-48 6-91 29-119 60-11 12-30 13-42 2s-13-30 4-44Z" fill="url(#green)"/>
+    <path d="M531 184c18-20 52-20 70 0 18 21 13 53-10 67-25 15-66 1-76-27-5-14 1-28 16-40Z" fill="#43d98e"/>
+    <circle cx="596" cy="334" r="16" fill="#43d98e"/>
+    <circle cx="194" cy="356" r="13" fill="#ffc247"/>
+    <circle cx="528" cy="154" r="10" fill="#ffc247"/>
+  </g>
+</svg>

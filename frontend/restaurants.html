@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants | Muncho HTML Frontend</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="brand" href="index.html"><span class="brand-mark">M</span><span>Muncho</span></a>
+        <form class="nav-search" action="restaurants.html" method="get">
+            <input name="q" placeholder="Search food or restaurant" aria-label="Search food or restaurant">
+            <button type="submit">Search</button>
+        </form>
+        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle><span></span><span></span><span></span></button>
+        <div class="nav-links" data-nav-menu>
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="login.html">Login</a>
+            <a href="../restaurants.php">Live Listing</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle>Light</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <span class="eyebrow">Restaurants</span>
+            <h1>Find your next meal</h1>
+            <p>Search by restaurant name, cuisine, category, or delivery area.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <form class="filter-bar">
+            <input placeholder="Search restaurants">
+            <input placeholder="Location">
+            <select>
+                <option>All cuisines</option>
+                <option>Pakistani</option>
+                <option>Fast Food</option>
+                <option>Italian</option>
+            </select>
+            <button class="btn btn-primary" type="button">Search</button>
+            <select>
+                <option>All categories</option>
+                <option>Biryani</option>
+                <option>Burgers</option>
+                <option>Pasta</option>
+            </select>
+        </form>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Restaurants found</h2>
+                    <p>Explore popular restaurants by cuisine, location, and category.</p>
+                </div>
+            </div>
+            <div class="grid grid-3">
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Spice Hub">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Pakistani</span><span class="badge badge-success">4.8 rating</span></div>
+                        <h3>Spice Hub</h3>
+                        <p>Biryani, karahi, and rolls from Gulberg.</p>
+                        <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                    </div>
+                </article>
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Burger Lab">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Fast Food</span><span class="badge badge-success">4.6 rating</span></div>
+                        <h3>Burger Lab</h3>
+                        <p>Burgers, fries, and drinks from Johar Town.</p>
+                        <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                    </div>
+                </article>
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80" alt="Pasta Point">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Italian</span><span class="badge badge-info">New</span></div>
+                        <h3>Pasta Point</h3>
+                        <p>Pastas, pizzas, and garlic bread from DHA.</p>
+                        <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                    </div>
+                </article>
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=900&q=80" alt="Taco Fiesta">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Mexican</span><span class="badge badge-success">4.7 rating</span></div>
+                        <h3>Taco Fiesta</h3>
+                        <p>Tacos, burrito bowls, and loaded nachos from Bahria Town.</p>
+                        <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                    </div>
+                </article>
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=80" alt="Sweet Crust Bakery">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Bakery</span><span class="badge badge-success">5.0 rating</span></div>
+                        <h3>Sweet Crust Bakery</h3>
+                        <p>Cakes, donuts, brownies, and celebration boxes from Liberty.</p>
+                        <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                    </div>
+                </article>
+                <article class="card restaurant-card">
+                    <img class="card-image" src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?auto=format&fit=crop&w=900&q=80" alt="Sushi Street">
+                    <div class="card-body">
+                        <div class="meta-row"><span class="badge">Japanese</span><span class="badge badge-success">4.0 rating</span></div>
+                        <h3>Sushi Street</h3>
+                        <p>Sushi rolls, rice bowls, tempura, and miso soup from DHA Phase 5.</p>
+                        <a class="btn btn-primary btn-small" href="menu.html">View menu</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
